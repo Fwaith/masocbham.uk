@@ -1,2 +1,14 @@
-<h1>Mgames</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<section class="hero" style="background-image: url('/background.JPG')">
+</section>
+
+<style>
+	.hero {
+		display: grid;
+		place-items: center;
+		width: 100%;
+		min-height: 75dvh;
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+	}
+</style>
