@@ -1,6 +1,9 @@
 <section class="hero" style="background-image: url('/background.JPG')">
 </section>
 
+<section class="test">
+</section>
+
 <style>
 	.hero {
 		display: grid;
@@ -10,5 +13,9 @@
 		background-size: cover;
 		background-position: center;
 		background-repeat: no-repeat;
+	}
+
+	.test {
+		height: 100dvh;
 	}
 </style>

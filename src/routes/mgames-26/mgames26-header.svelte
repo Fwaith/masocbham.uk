@@ -8,7 +8,6 @@
 			<span>MGAMES 2026</span>
 		</a>
 		<nav class="nav">
-			<a href="/mgames-26/info">Info</a>
 			<a href="/mgames-26/sports">Sports</a>
 			<a href="/mgames-26/standings">Standings</a>
 		</nav>
@@ -77,11 +76,19 @@
 		font-family: 'Bebas Neue';
 		font-size: 1.67rem;
 		line-height: 1;
-		color: #FAFAFA;
+		color: transparent;
 		transition: color 0.15s ease;
+
+		background-color: #FAFAFA;
+		background-image: url('/nav-texture.png');
+		backgroud-blend-mode: multiply;
+		background-size: cover;
+		background-clip: text;
 	}
 
 	.nav a:hover {
-		color: #a2480e;
+		background-color: #a2480e;
+		background-image: url('/nav-texture.png');
+		background-blend-mode: multiply;
 	}
 </style>
