@@ -10,7 +10,7 @@
 		display: grid;
 		place-items: center;
 		width: 100%;
-		min-height: 75dvh;
+		min-height: 75svh;
 		background-size: cover;
 		background-position: center;
 		background-repeat: no-repeat;
@@ -18,7 +18,7 @@
 
 	.content {
 		position: relative;
-		height: 100vh;
+		height: auto;
 		background: linear-gradient(180deg, #391100, #a2480e);
 	}
 
@@ -27,7 +27,6 @@
 		top: 0;
 		height: 50vh;
 		background-image: url('Old-Joe.png');
-		background-attachment: fixed;
 		background-size: 20vw;
 		background-position: right bottom;
 		background-repeat: no-repeat;
