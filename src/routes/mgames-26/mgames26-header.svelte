@@ -8,7 +8,6 @@
 			<span>MGAMES 2026</span>
 		</a>
 		<nav class="nav">
-			<a href="/mgames-26/sports">Sports</a>
 			<a href="/mgames-26/standings">Standings</a>
 		</nav>
 	</div>
@@ -81,7 +80,7 @@
 
 		background-color: #FAFAFA;
 		background-image: url('/nav-texture.png');
-		backgroud-blend-mode: multiply;
+		background-blend-mode: multiply;
 		background-size: cover;
 		background-clip: text;
 	}
@@ -90,5 +89,21 @@
 		background-color: #a2480e;
 		background-image: url('/nav-texture.png');
 		background-blend-mode: multiply;
+	}
+
+	@media (max-width: 450px) {
+		.header-container {
+			flex-direction: column;
+			align-items: flex-start; /* Keeps the logo on the left */
+			gap: 1rem; /* Adds space between logo and nav */
+		}
+
+		.nav {
+			align-self: flex-end; /* Pushes the nav to the right side */
+		}
+
+		.logo span {
+			white-space: nowrap; /* Forces "MGAMES 2026" to stay on one line */
+		}
 	}
 </style>
