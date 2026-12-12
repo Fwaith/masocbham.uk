@@ -18,7 +18,7 @@
 
 	.content {
 		position: relative;
-		height: 200svh;
+		height: 250svh;
 		background: linear-gradient(180deg, #391100, #a2480e);
 	}
 
@@ -26,10 +26,29 @@
 		position: sticky;
 		top: 0;
 		height: 100svh;
-		background-image: url('/Old-Joe.png');
-		background-size: 12vw;
-		background-position: right top 18vh;
-		background-repeat: no-repeat;
 		z-index: 0;
+	}
+
+	.stationary-bg::before {
+		content: "";
+		position: absolute;
+		inset: 0;
+		background-image: url('/header-texture.png');
+		background-size: 140vw;
+		background-position: center top 10vh;
+		background-repeat: no-repeat;
+		opacity: 0.3;
+		z-index: -1;
+	}
+
+	.stationary-bg::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		background-image: url('/Old-Joe.png'), url('/snf.png');
+		background-size: 12vw, 25vw;
+		background-position: right top 19vh, left top 53vh;
+		background-repeat: no-repeat;
+		z-index: 1;
 	}
 </style>
