@@ -19,6 +19,7 @@
 		background: linear-gradient(90deg, #391100, #a2480e);
 		color: #FAFAFA;
 		z-index: 0;
+		border-bottom: 0.1rem solid #FAFAFA;
 	}
 
 	header::before {
