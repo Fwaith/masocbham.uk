@@ -18,17 +18,17 @@
 
 	.content {
 		position: relative;
-		height: auto;
+		height: 200svh;
 		background: linear-gradient(180deg, #391100, #a2480e);
 	}
 
 	.stationary-bg {
 		position: sticky;
 		top: 0;
-		height: 50vh;
-		background-image: url('Old-Joe.png');
-		background-size: 20vw;
-		background-position: right bottom;
+		height: 100svh;
+		background-image: url('/Old-Joe.png');
+		background-size: 12vw;
+		background-position: right top 18vh;
 		background-repeat: no-repeat;
 		z-index: 0;
 	}
