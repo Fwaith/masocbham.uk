@@ -1,14 +1,24 @@
-<section class="hero" style="background-image: url('/background.JPG')">
-</section>
+<div class="page-section">
+	<section class="hero" style="background-image: url('/background.JPG')">
+	</section>
 
-<section class="content">
-	<div class="stationary-bg"></div>
-</section>
+	<section class="page-content">
+		<div class="stationary-bg"></div>
+	</section>
+</div>
 
 <style>
+	.page-section {
+		display: flex;
+		flex-direction: column;
+		min-height: 100svh
+	}
+
 	.hero {
-		display: grid;
-		place-items: center;
+		flex: 1;
+		display: flex;
+		align-items: center;
+		justify-content: center;
 		width: 100%;
 		min-height: 75svh;
 		background-size: cover;
@@ -16,7 +26,7 @@
 		background-repeat: no-repeat;
 	}
 
-	.content {
+	.page-content {
 		position: relative;
 		height: 250svh;
 		background: linear-gradient(180deg, #391100, #a2480e);
@@ -36,7 +46,7 @@
 		background-image: url('/header-texture.png');
 		background-size: 140vw;
 		background-position: center top 10vh;
-		background-repeat: no-repeat;
+		background-repeat: repeat-y;
 		opacity: 0.3;
 		z-index: -1;
 	}
