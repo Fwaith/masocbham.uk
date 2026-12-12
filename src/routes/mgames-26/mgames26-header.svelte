@@ -93,17 +93,18 @@
 
 	@media (max-width: 450px) {
 		.header-container {
+			margin: 1rem;
 			flex-direction: column;
-			align-items: flex-start; /* Keeps the logo on the left */
-			gap: 1rem; /* Adds space between logo and nav */
+			align-items: flex-start;
+			gap: 1rem;
 		}
 
 		.nav {
-			align-self: flex-end; /* Pushes the nav to the right side */
+			align-self: flex-end;
 		}
 
 		.logo span {
-			white-space: nowrap; /* Forces "MGAMES 2026" to stay on one line */
+			white-space: nowrap;
 		}
 	}
 </style>
