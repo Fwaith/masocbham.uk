@@ -16,14 +16,22 @@
 
 	.hero {
 		flex: 1;
+		aspect-ratio: 16 / 9;
 		display: flex;
 		align-items: center;
 		justify-content: center;
 		width: 100%;
-		min-height: 75svh;
+		max-height: 75svh;
 		background-size: cover;
 		background-position: center;
 		background-repeat: no-repeat;
+	}
+
+	@media (max-width: 768px) {
+		.hero {
+			aspect-ratio: 4 / 3;
+			max-height: 40svh;
+		}
 	}
 
 	.page-content {
